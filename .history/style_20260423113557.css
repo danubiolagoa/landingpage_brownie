@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  outline: 0;
+  box-sizing: border-box;
+  background-color: #eeebe6;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 200px;
+  
+}
+.img-logo {
+  height: 80px;
+}
+
+.ul-nav {
+  display: flex;
+  list-style: none;
+  gap: 40px;
+}
+
+.btn-header {
+  padding: 10px;
+  background-color: #4A3428;
+  color: #fff;
+}
+
+.btn-header > i {
+  background-color: #4A3428
+}
